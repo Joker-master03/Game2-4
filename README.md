@@ -13,11 +13,21 @@
 
 使用 Godot 4.7 或更新版本開啟 `project.godot`，執行主場景。所有關卡互動皆可用滑鼠操作。
 
+## 瀏覽器遊玩
+
+推送至 `main` 後，GitHub Actions 會匯出 Web 版本並部署到 GitHub Pages。部署完成後可直接在瀏覽器遊玩：
+
+https://joker-master03.github.io/Game2-4/
+
 ## Blender 角色模型
 
 - `BlenderSource/little_dreamer.blend`：可在 Blender 5.3 開啟的原創精靈模型與攝影棚場景。
 - `little_dreamer.glb`：遊戲中使用的 3D 角色。
 - `BlenderSource/CreateDreamer.py`：重新製作角色模型與 GLB 的 Blender Python 腳本。
 - `BlenderSource/little_dreamer_preview.png`：角色模型預覽圖。
+
+## 字型
+
+瀏覽器版內含 Noto Sans TC 字型，確保繁體中文不依賴玩家電腦已安裝的字型；字型依 SIL Open Font License 1.1 授權，詳見 `Fonts/OFL.txt`。
 
 課程對照依據：翰林五上第三單元的水溶液分離與酸鹼性學習目標。關卡內容為原創改編，並非課本頁面重製。

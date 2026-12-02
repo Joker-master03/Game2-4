@@ -1,6 +1,7 @@
 extends Node3D
 
 const DREAMER_SCENE := preload("res://little_dreamer.glb")
+const UI_FONT := preload("res://Fonts/NotoSansTC-VF.ttf")
 
 const LEVELS := [
 	{
@@ -283,10 +284,7 @@ func _build_hud() -> void:
 	canvas.add_child(ui_root)
 
 	var ui_theme := Theme.new()
-	var ui_font := SystemFont.new()
-	ui_font.font_names = PackedStringArray(["Microsoft JhengHei UI", "Microsoft JhengHei", "Noto Sans CJK TC"])
-	ui_font.allow_system_fallback = true
-	ui_theme.default_font = ui_font
+	ui_theme.default_font = UI_FONT
 	ui_theme.default_font_size = 18
 	ui_root.theme = ui_theme
 
